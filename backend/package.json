@@ -21,7 +21,7 @@
     "openai",
     "chatgpt"
   ],
-  "author": "",
+  "author": "Anglesvar Appiya Chandrasekar",
   "license": "ISC",
   "dependencies": {
     "express": "^4.18.2",
