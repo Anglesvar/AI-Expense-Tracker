@@ -5,7 +5,9 @@ import { Header } from './components/Header';
 import { SuccessCard } from './components/SuccessCard';
 import { ExpenseAPIError } from './api/helpers/expense-api-error';
 import { getExpenses, addExpense, deleteExpense } from './api';
-import { ExpenseInput, ExpenseList } from './components/Expense';
+import { ExpenseList } from './components/ExpenseList';
+import { ExpenseInput } from './components/ExpenseInput';
+
 
 export function ExpenseTrackerScreen() {
   const [expenses, setExpenses] = useState<Expense[]>([]);
