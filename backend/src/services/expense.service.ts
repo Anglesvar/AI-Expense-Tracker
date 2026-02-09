@@ -169,7 +169,7 @@ export class ExpenseService {
   async findByDateRange(startDate: string, endDate: string): Promise<Expense[]> {
     return this.findAll({ startDate, endDate });
   }
-
+}
 
 // Export singleton instance
 export const expenseService = new ExpenseService();

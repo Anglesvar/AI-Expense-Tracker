@@ -28,20 +28,16 @@ if (config.isDevelopment) {
  * Health check endpoint
  */
 app.get('/health', async (_: Request, res: Response) => {
-  try {
-    const { expenseService } = await import('./services/expense.service.js');
-  
+  try {  
     const { expenseParser } = await import('./services/expense-parser.service.js');
 
     expenseParser.parseExpense("Netflix 649");
 
-    const stats = await expenseService.getStats();
     
     res.json({
       status: 'ok',
       environment: config.nodeEnv,
-      database: 'connected',
-      stats
+      database: 'connected'
     });
   } catch (error) {
     res.status(500).json({
